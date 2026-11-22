@@ -18,7 +18,7 @@ My name is Amr and I'm passionate about Tech and a huge Cybersecurity/Cloud Secu
 
 <h2>👨🏽‍🎓 Education:</h2>
 
-- Bachelor's in Information Technology (IT)
+- Bachelor's in Information Technology (IT), First Class Honours 
 
 <h2> 🤳 Connect with me:</h2>
 
