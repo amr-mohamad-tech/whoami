@@ -23,7 +23,7 @@ My name is Amr and I'm passionate about Tech and a huge Cybersecurity/Cloud Secu
 <h2> 🤳 Connect with me:</h2>
 
 - 📫 You can reach me on LinkedIn
-- [LinkedIn](https://.linkedin.com/in/amr-mohamad-tech)
+- [LinkedIn](https://linkedin.com/in/amr-mohamad-tech)
 
 
 
