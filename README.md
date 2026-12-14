@@ -55,9 +55,7 @@ I post about DevOps and the projects I'm building on LinkedIn. Come and follow a
 <a href="https://www.linkedin.com/in/amr-mohamad-tech"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
  
 ---
- 
-### Final Note
- 
+
 ### Final Note
 
 ```bash
